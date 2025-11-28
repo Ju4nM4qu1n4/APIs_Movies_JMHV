@@ -1,6 +1,6 @@
 ﻿using System.ComponentModel.DataAnnotations;
 
-namespace API.J.Movies.DAL.Dtos.Category
+namespace APIs_Movies_JMHV.DAL.Dtos.Category
 {
     public class CategoryDto
     {

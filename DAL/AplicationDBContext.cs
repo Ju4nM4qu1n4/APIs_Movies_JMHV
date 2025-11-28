@@ -1,8 +1,8 @@
 ﻿using System.Collections.Generic;
-using API.J.Movies.DAL.Models;
-using Microsoft.EntityFrameworkCore;
+using APIs_Movies_JMHV.DAL.Models;
+using Microsoft.EntityFrameworkCore;   
 
-namespace API.J.Movies.DAL
+namespace APIs_Movies_JMHV.DAL
 {
     public class ApplicationDbContext : DbContext
     {
@@ -13,5 +13,6 @@ namespace API.J.Movies.DAL
 
         //Definir los DbSets (tablas) que voy a utilizar en mi aplicaciòn
         public DbSet<Category> Categories { get; set; }
+        public DbSet<Movie> Movies { get; set; }
     }
 }

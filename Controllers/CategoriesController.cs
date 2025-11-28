@@ -1,9 +1,8 @@
-﻿
-using API.J.Movies.DAL.Dtos.Category;
-using API.J.Movies.Services.IServices;
+﻿using APIs_Movies_JMHV.DAL.Dtos.Category;
+using APIs_Movies_JMHV.Services.IServices;
 using Microsoft.AspNetCore.Mvc;
 
-namespace API.J.Movies.Controllers
+namespace APIs_Movies_JMHV.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]

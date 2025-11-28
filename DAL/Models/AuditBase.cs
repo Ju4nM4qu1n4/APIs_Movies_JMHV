@@ -1,6 +1,6 @@
 ﻿using System.ComponentModel.DataAnnotations;
 
-namespace API.J.Movies.DAL.Models
+namespace APIs_Movies_JMHV.DAL.Models
 {
     public class AuditBase
     {
